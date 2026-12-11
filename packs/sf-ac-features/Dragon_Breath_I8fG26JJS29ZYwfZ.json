@@ -32,12 +32,33 @@
             "value": "fire"
           },
           {
+            "label": "PF2E.TraitForce",
+            "value": "force",
+            "predicate":[
+              "self:trait:arcane"
+            ]
+          },
+          {
+            "label": "PF2E.TraitMental",
+            "value": "mental",
+            "predicate":[
+              "self:trait:occult"
+            ]
+          },
+          {
             "label": "PF2E.TraitPiercing",
             "value": "piercing"
           },
           {
             "label": "PF2E.TraitPoison",
             "value": "poison"
+          },
+          {
+            "label": "PF2E.TraitSpirit",
+            "value": "spirit",
+            "predicate":[
+              "self:trait:divine"
+            ]
           },
           {
             "label": "PF2E.TraitVoid",
