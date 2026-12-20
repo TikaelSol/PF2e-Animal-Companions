@@ -5,7 +5,7 @@
   "img": "icons/sundries/books/book-red-exclamation.webp",
   "effects": [],
   "folder": null,
-  "sort": 0,
+  "sort": 3200000,
   "flags": {
     "core": {}
   },
@@ -59,8 +59,29 @@
       },
       {
         "key": "Resistance",
-        "type": "{actor|flags.system.evolutionFeats.energyHeartChoice}",
+        "type": "{item|flags.system.rulesSelections.damageChoice}",
         "value": "max(1,floor(@actor.level/2))"
+      },
+      {
+        "adjustName": false,
+        "choices": {
+          "attacks": true
+        },
+        "flag": "strike",
+        "key": "ChoiceSet",
+        "prompt": "PF2E.SpecificRule.Prompt.Attack"
+      },
+      {
+        "key": "DamageAlteration",
+        "mode": "override",
+        "property": "damage-type",
+        "selectors": [
+          "{item|flags.system.rulesSelections.strike}-damage"
+        ],
+        "value": "{item|flags.system.rulesSelections.damageChoice}",
+        "predicate": [
+          "dice:slug:base"
+        ]
       }
     ],
     "slug": "energy-heart-cc",
@@ -114,8 +135,8 @@
   },
   "_stats": {
     "systemId": "pf2e",
-    "systemVersion": "7.7.1",
-    "coreVersion": "13.350",
+    "systemVersion": "8.7.2",
+    "coreVersion": "14.371",
     "compendiumSource": "Compendium.pf2e.feats-srd.Item.0PCDkVnRxVqxsp9j",
     "duplicateSource": null,
     "exportSource": null
