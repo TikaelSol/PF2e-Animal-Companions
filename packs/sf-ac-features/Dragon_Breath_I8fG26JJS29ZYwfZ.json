@@ -34,14 +34,14 @@
           {
             "label": "PF2E.TraitForce",
             "value": "force",
-            "predicate":[
+            "predicate": [
               "self:trait:arcane"
             ]
           },
           {
             "label": "PF2E.TraitMental",
             "value": "mental",
-            "predicate":[
+            "predicate": [
               "self:trait:occult"
             ]
           },
@@ -56,7 +56,7 @@
           {
             "label": "PF2E.TraitSpirit",
             "value": "spirit",
-            "predicate":[
+            "predicate": [
               "self:trait:divine"
             ]
           },

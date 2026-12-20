@@ -1,0 +1,79 @@
+{
+  "_id": "UANazM5XMYdMkVtX",
+  "folder": null,
+  "img": "icons/sundries/books/book-red-exclamation.webp",
+  "name": "Nimble Form (CC)",
+  "system": {
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "class",
+    "description": {
+      "value": "<p>Your eidolon evolves into a figure of pure grace. Your multiple attack penalty from your eidolon's agile unarmed attacks becomes –3 for a second attack and –6 for subsequent attacks (rather than –4 and –8).</p>",
+      "gm": ""
+    },
+    "level": {
+      "value": 10
+    },
+    "prerequisites": {
+      "value": []
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Pathfinder Impossible Magic",
+      "authors": ""
+    },
+    "rules": [
+      {
+        "key": "MultipleAttackPenalty",
+        "predicate": [
+          "agile"
+        ],
+        "selector": "attack",
+        "value": -3
+      }
+    ],
+    "subfeatures": {
+      "proficiencies": {},
+      "senses": {},
+      "suppressedFeatures": []
+    },
+    "traits": {
+      "rarity": "common",
+      "value": [
+        "evolution",
+        "summoner"
+      ],
+      "otherTags": []
+    },
+    "slug": "nimble-form",
+    "_migration": {
+      "version": 0.961,
+      "previous": null
+    },
+    "onlyLevel1": false,
+    "maxTakable": 1,
+    "location": null
+  },
+  "type": "feat",
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf2e",
+    "systemVersion": "8.7.2",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "qA45GVv5hySaf9b5": 3
+  },
+  "flags": {},
+  "sort": 2600000,
+  "_key": "!items!UANazM5XMYdMkVtX"
+}
