@@ -76,6 +76,11 @@
         ]
       },
       {
+        "key": "RollOption",
+        "option": "self:trait:{item|flags.system.rulesSelections.dragonTradition.tradition}",
+        "priority": 100
+      },
+      {
         "key": "ActiveEffectLike",
         "mode": "upgrade",
         "path": "system.skills.intimidation.rank",
