@@ -65,11 +65,14 @@
       {
         "adjustName": false,
         "choices": {
-          "attacks": true
+          "attacks": true,
+          "predicate": [
+            "item:category:unarmed"
+          ]
         },
         "flag": "strike",
         "key": "ChoiceSet",
-        "prompt": "PF2E.SpecificRule.Prompt.Attack"
+        "prompt": "PF2E.SpecificRule.Prompt.UnarmedAttack"
       },
       {
         "key": "DamageAlteration",
